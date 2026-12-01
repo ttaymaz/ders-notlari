@@ -45,7 +45,8 @@ foreach (IIndirilebilir i in indirilebilirler)
 Console.WriteLine($"Toplam indirme boyutu: {toplamBoyut:F1} MB");
 
 
-// ARAYÜZ: yalnızca sözleşme. Gövde yok, alan yok, kurucu yok.
+// ARAYÜZ: yalnızca sözleşme. Alan yok, kurucu yok; bu derste gövde de
+// yazmıyoruz (C# 8'den beri yazılabiliyor — bkz. 03-coklu-arayuz.cs).
 // Adın başına I koymak C# geleneğidir (Interface).
 interface IIndirilebilir
 {

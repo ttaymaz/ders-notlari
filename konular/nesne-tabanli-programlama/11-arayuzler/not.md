@@ -50,7 +50,9 @@ interface IIndirilebilir
 }
 ```
 
-Arayüzde **gövde yok, alan yok, kurucu yok.** Yalnızca "ne yapılabilir" listesi.
+Arayüzde **alan yok, kurucu yok**, ve bu derste üyelerine **gövde de yazmıyoruz.** Yalnızca "ne yapılabilir" listesi.
+
+> C# 8'den beri arayüz üyesine gövde yazmak *mümkün*. Neden bilinçli olarak yazmadığımızı 3. bölümde, elmas probleminin sonunda göreceksiniz.
 
 > Ad başına `I` koymak C# geleneğidir (Interface). Zorunlu değil ama her yerde uygulanır; siz de uyun.
 
@@ -123,9 +125,42 @@ Buna **elmas problemi** denir. İki sınıftan türemek serbest olsaydı:
 
 `D` sınıfında `Yazdir` çağrıldığında `B`'nin mi `C`'nin mi versiyonu çalışacak? **Cevabı yok.** Bu yüzden C# çoklu sınıf kalıtımını yasaklar.
 
-Arayüzlerde bu sorun yoktur çünkü **arayüz gövde taşımaz.** İki arayüz aynı adlı metodu isterse, sınıf o metodu bir kez yazar ve ikisini de karşılar. Çakışacak bir gövde yoktur.
+**Gövdesiz** arayüz üyelerinde bu sorun yoktur. İki arayüz aynı adlı metodu isterse, sınıf o metodu bir kez yazar ve ikisini de karşılar. Çakışacak bir gövde yoktur.
 
-> **Bedeli:** arayüze yeni bir üye eklemek, o arayüzü uygulayan **her sınıfı** derlenemez hâle getirir. Bu yüzden arayüzleri **küçük tutun.**
+### C# 8 sonrası: elmas geri dönüyor
+
+C# 8'den beri arayüz üyesine **varsayılan bir gövde** yazılabilir:
+
+```csharp
+interface IYazdirilabilir
+{
+    void Yazdir();
+    void Onizle() { Console.WriteLine("varsayılan önizleme"); }   // gövdeli üye
+}
+```
+
+Bu arayüzü uygulayan sınıf `Onizle`'yi yazmak zorunda değildir; yazmazsa varsayılan gövde çalışır.
+
+Gövde olunca **elmas da geri gelir.** Yukarıdaki şemayı harfler yerine arayüzlerle düşünün: en üstte `IKayit` bir `Bilgi()` gövdesi veriyor, altındaki iki arayüz bu gövdeyi **farklı biçimde** değiştiriyor, en alttaki `Belge` sınıfı ikisini birden uyguluyor. `Bilgi()` çağrıldığında hangisi çalışacak?
+
+C# bu kez yasaklamaz, **derleme zamanında sizi durdurur:**
+
+```
+error CS8705: 'IKayit.Bilgi()' arabirim üyesinin en belirgin bir uygulaması yok.
+```
+
+Çözüm, `Belge` sınıfının `Bilgi()` metodunu **kendisinin yazmasıdır.** Kararı derleyici değil, programcı verir.
+
+| Belirsizlik | C#'ın cevabı |
+| ----------- | ------------ |
+| İki **sınıftan** türemek | **Yasak** — hiç yazamazsınız |
+| İki **arayüzden** aynı metot için farklı gövde | **Derleme hatası** — sınıf kendi sürümünü yazmalı |
+
+İkisinde de belirsizlik çalışma zamanına bırakılmıyor. Dönem boyunca tekrarladığımız ilke burada da geçerli: **derleyicinin yakaladığı hata iyidir.**
+
+Bu derste arayüzlere gövde yazmıyoruz; sözleşme olarak kalmaları tasarımı sade tutar. Ama .NET kütüphanelerinde gövdeli arayüz üyeleriyle karşılaşacaksınız. Örneği `kod/03-coklu-arayuz.cs` dosyasının sonunda.
+
+> **Bedeli:** arayüze **gövdesiz** yeni bir üye eklemek, o arayüzü uygulayan **her sınıfı** derlenemez hâle getirir. Varsayılan gövde bu sorunu çözmek için C#'a eklendi — ama yukarıdaki elmas riskini de beraberinde getirdi. Arayüzleri **küçük tutun.**
 
 ---
 

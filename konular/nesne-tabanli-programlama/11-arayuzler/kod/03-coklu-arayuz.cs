@@ -126,12 +126,50 @@ class SesliKitap : Demirbas, IIndirilebilir, IDinlenebilir
 // D sınıfında Yazdir çağrıldığında B'nin mi C'nin mi versiyonu
 // çalışacak? Cevabı yok. Bu yüzden C# çoklu SINIF kalıtımını yasaklar.
 //
-// Arayüzlerde bu sorun yoktur çünkü arayüz GÖVDE TAŞIMAZ. İki arayüz
-// aynı adlı metodu isterse, sınıf o metodu bir kez yazar ve ikisini de
-// karşılar. Çakışacak bir gövde yok.
+// GÖVDESİZ arayüz üyelerinde bu sorun yoktur. İki arayüz aynı adlı
+// metodu isterse, sınıf o metodu bir kez yazar ve ikisini de karşılar.
+// Çakışacak bir gövde yok.
+//
+// Ama C# 8'den beri arayüz üyesine gövde YAZILABİLİR. O zaman elmas
+// geri gelir — dosyanın sonundaki son denemeye bakın.
 //
 // --- DENEYİN ---
 //
 // IDinlenebilir arayüzüne "void Duraklat();" ekleyin. Hangi sınıf(lar)
-// derlenmez oldu? Arayüze üye eklemenin bedeli budur: o arayüzü uygulayan
-// HER sınıf güncellenmek zorundadır. Bu yüzden arayüzleri küçük tutun.
+// derlenmez oldu? Gövdesiz üye eklemenin bedeli budur: o arayüzü
+// uygulayan HER sınıf güncellenmek zorundadır. Arayüzleri küçük tutun.
+//
+// Sonra aynı satırı gövdeyle yazın:
+//     void Duraklat() { Console.WriteLine("duraklatıldı"); }
+// Şimdi kırılan sınıf var mı? C# 8'deki varsayılan gövde tam olarak bu
+// sorunu çözmek için eklendi.
+//
+// --- SON DENEME: GÖVDELİ ARAYÜZDE ELMAS GERİ DÖNER ---
+//
+// Aşağıdaki bloğu dosyanın SONUNA kopyalayıp yorum işaretlerini kaldırın.
+// Şekil yukarıdaki elmasın aynısı, harfler yerine arayüzler:
+//
+//        IKayit                 (Bilgi gövdesi var)
+//        /    \
+//  IKaydedilebilir  IPaylasilabilir   (ikisi de gövdeyi değiştirmiş)
+//        \    /
+//        Belge
+//
+// interface IKayit { void Bilgi() { Console.WriteLine("IKayit"); } }
+// interface IKaydedilebilir : IKayit
+// {
+//     void IKayit.Bilgi() { Console.WriteLine("IKaydedilebilir"); }
+// }
+// interface IPaylasilabilir : IKayit
+// {
+//     void IKayit.Bilgi() { Console.WriteLine("IPaylasilabilir"); }
+// }
+// class Belge : IKaydedilebilir, IPaylasilabilir { }
+//
+// Derleyici CS8705 verir: "en belirgin bir uygulaması yok". Hangi gövdenin
+// çalışacağına karar veremiyor. Belge sınıfının içine şunu yazın:
+//
+//     public void Bilgi() { Console.WriteLine("Belge kendi sürümünü yazdı"); }
+//
+// Düzeldi mi? Sınıflarda C# elması YASAKLAR; gövdeli arayüzlerde ise
+// kararı SİZE bırakır ve vermediğiniz sürece derlemez.
