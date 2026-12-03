@@ -16,7 +16,7 @@ yazılı final sınavı yapılmaz. **Bütünleme sınavı yazılıdır** (kod ok
 | **Çalışma biçimi** | Bireysel |
 | **Ne** | Kendi seçtiğiniz bir alanda, katmanlı bir C# konsol uygulaması |
 | **Nerede** | Kendi GitHub hesabınızda, ortak şablondan açılan bir repo |
-| **Alan seçimi** | **2 Aralık 2026** Çarşamba, 23.59 (uzatıldı) — form: **`forms.gle/ofa94FXi2wfR2uHj6`** |
+| **Alan seçimi** | **6 Aralık 2026** Pazar, 23.59 (son uzatma) — form: **`forms.gle/ofa94FXi2wfR2uHj6`** |
 | **Ara teslim** | **10 Aralık 2026** Perşembe, 23.59 — notlanmaz, geri bildirim 18 Aralık dersinde |
 | **Son teslim** | **2 Ocak 2027** Cumartesi, 23.59 — repo public olur |
 | **Değişiklik isteği** | 4 Ocak 2027'de reponuza açılan issue; **48 saat** içinde pull request |
@@ -59,8 +59,8 @@ kodun kendisi.
 
 ### 2.2 Formu doldurun
 
-Alan seçimi formu: **<https://forms.gle/ofa94FXi2wfR2uHj6>** (2 Aralık
-23.59'da kendiliğinden kapanır; ilk tarih 27 Kasım'dı, uzatıldı). Formda adınız, numaranız,
+Alan seçimi formu: **<https://forms.gle/ofa94FXi2wfR2uHj6>** (6 Aralık
+23.59'da kendiliğinden kapanır; ilk tarih 27 Kasım'dı, iki kez uzatıldı). Formda adınız, numaranız,
 GitHub kullanıcı adınız, repo adresiniz ve alanınız sorulur.
 
 **Alanlar ilk gelen alır.** Bir alanı biri seçtiğinde listeden düşer.
@@ -236,7 +236,7 @@ kopyalanır; sonraki commit'ler değerlendirilmez. Repo bu saate kadar
 | Tarih | Ne |
 | ----- | -- |
 | 20 Kasım 2026 | Proje duyurusu; şablon ve form açılır |
-| **2 Aralık** | Alan seçimi formu kapanır (27 Kasım'dan uzatıldı) |
+| **6 Aralık** | Alan seçimi formu kapanır (son uzatma) |
 | **10 Aralık**, 23.59 | Ara teslim |
 | 18 Aralık | Ara teslim geri bildirimi (derste) |
 | **2 Ocak 2027**, 23.59 | Son teslim; repo public |
