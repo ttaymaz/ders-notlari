@@ -49,7 +49,7 @@ DönüşTipi MetotAdı(parametreler)
 
 > **`static` nerede?** İnternetteki örneklerin çoğunda `static void SelamVer()` biçimini göreceksiniz. O yazım, `class` ve `Main` içeren yapı içindir. Biz üst düzey ifadeler kullandığımız için metotları doğrudan yazabiliyoruz; bu biçimdeki metotlara **yerel fonksiyon** denir.
 >
-> **Gelecek hafta** aşırı yükleme konusuna geçtiğimizde `class` ve `static` kelimeleriyle tanışacaksınız — çünkü yerel fonksiyonlar aşırı yüklenemez. Tam anlamlarını ise ikinci sınıfta nesne tabanlı programlamada öğreneceksiniz.
+> **Gelecek hafta** aşırı yükleme konusuna geçtiğimizde `class` ve `static` kelimeleriyle tanışacaksınız — çünkü yerel fonksiyonlar aşırı yüklenemez. `class` kelimesinin anlamını bahar döneminde veri yapılarını kurarken, `static` kelimesinin ayrıntısını ise ikinci sınıfta nesne tabanlı programlamada öğreneceksiniz.
 
 ---
 

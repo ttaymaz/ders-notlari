@@ -2,7 +2,7 @@
 //
 // Aşırı yükleme haftasında metotlarımızı "static class Hesap" kutusuna
 // koymuş ve şu notu düşmüştük:
-//   "Bunları şimdi ezberlemeyin. İkinci sınıfta ayrıntısıyla öğreneceksiniz."
+//   "Bunları şimdi ezberlemeyin. static'in bütün ayrıntısı ikinci sınıfta."
 // Bu dosya o notun karşılığıdır.
 //
 // Çalıştırmak için:  dotnet run 04-matematiksel-islemler.cs

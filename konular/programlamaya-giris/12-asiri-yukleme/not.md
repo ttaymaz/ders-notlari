@@ -65,7 +65,7 @@ static class Hesap
 | `static` | "Kutudan bir örnek üretmeye gerek yok, doğrudan çağır" |
 | `public` | "Kutunun dışından erişilebilir" |
 
-> **Bunları şimdi ezberlemeyin.** İkinci sınıfta nesne tabanlı programlamada her birinin ne anlama geldiğini ayrıntısıyla öğreneceksiniz. Şu an bilmeniz gereken tek şey: aşırı yükleme kutu içinde çalışır, dışında çalışmaz.
+> **Bunları şimdi ezberlemeyin.** `class` kelimesinin ne anlama geldiğini bahar döneminde göreceksiniz: bağlı liste gibi veri yapılarını kurmak istediğinizde sınıf ve nesne kavramı kendiliğinden gerekli hale gelecek. `static` ve `public` kelimelerinin bütün ayrıntısı ise ikinci sınıfta, nesne tabanlı programlamada gelecek. Şu an bilmeniz gereken tek şey: aşırı yükleme kutu içinde çalışır, dışında çalışmaz.
 
 Çağırırken kutunun adını da yazarsınız: `Hesap.Topla(5, 10)`.
 

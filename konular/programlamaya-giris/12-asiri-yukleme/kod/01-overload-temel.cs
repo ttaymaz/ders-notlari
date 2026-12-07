@@ -23,7 +23,8 @@ Console.WriteLine(true);
 Console.WriteLine(3.14);
 
 
-// Metot kutumuz. Bu yapının ayrıntısını ikinci sınıfta göreceksiniz.
+// Metot kutumuz. class'ı bahar döneminde, static'in ayrıntısını ikinci
+// sınıfta göreceksiniz.
 // static: "bu metodu çağırmak için kutudan bir örnek üretmeye gerek yok"
 static class Hesap
 {
