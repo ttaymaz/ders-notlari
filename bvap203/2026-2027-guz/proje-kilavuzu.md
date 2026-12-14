@@ -14,8 +14,8 @@ yoktur.
 | --- | --- |
 | **Çalışma biçimi** | Bireysel |
 | **Teslim** | **27 Aralık 2026, Pazar, saat 23.59** |
-| **Teslim yeri** | UES ders sayfası — tek dosya, tek seferde |
-| **Dosya biçimi** | Not defterinizin **HTML** çıktısı |
+| **Teslim yeri** | UES ders sayfası — tek ZIP dosyası, tek seferde |
+| **Dosya biçimi** | Not defterinizin **HTML** çıktısı, **ZIP** içinde |
 | **Değerlendirme** | 100 puan üzerinden; aşağıdaki tabloya göre |
 | **Geri bildirim** | **29 Aralık 2026** Salı, son derste (bilgilendirme) |
 | **Resmî not ilanı** | Final döneminde, OBS üzerinden |
@@ -50,13 +50,24 @@ Not defterinizi Databricks içinde hazırlayın, sonra HTML olarak dışa aktar�
 Çıkan dosya tek parçadır: kod, çıktılar ve grafikler içinde gömülü gelir.
 Herhangi bir tarayıcıda açılır, Databricks hesabı gerekmez.
 
-**Dosya adı:**
+**UES'e HTML dosyası doğrudan yüklenmez; ZIP içinde yüklenir.** HTML
+dosyasını tek başına bir ZIP arşivine sıkıştırın. Windows'ta dosyaya sağ
+tıklayıp sıkıştırma seçeneğini kullanabilirsiniz.
+
+**Dosya adları:**
 
 ```
-BVAP203-Proje-AdSoyad.html
+BVAP203-Proje-AdSoyad.zip
+└── BVAP203-Proje-AdSoyad.html
 ```
 
-Türkçe karakter ve boşluk kullanmayın: `BVAP203-Proje-AyseYilmaz.html`.
+Türkçe karakter ve boşluk kullanmayın: `BVAP203-Proje-AyseYilmaz.zip`.
+
+- ZIP'in içinde **yalnızca HTML dosyası** olsun; `.py`, ekran görüntüsü ya
+  da başka bir dosya eklemeyin.
+- Biçim **ZIP** olsun; RAR, 7z veya başka bir arşiv açılmayabilir.
+- Yüklemeden önce ZIP'i açıp HTML'in içinde olduğunu ve tarayıcıda
+  açıldığını bir kez kontrol edin.
 
 > **Dışa aktarmadan önce not defterini baştan sona bir kez çalıştırın.**
 > HTML çıktısı hücrelerin **son çalıştırıldığı hâlini** gömer. Hata veren ya
@@ -174,9 +185,15 @@ sorusuna cevap veremiyorsanız o cümle sizin değildir.
 **27 Aralık 2026, Pazar, 23.59.** UES ders sayfasındaki proje ödevine tek
 dosya yüklenir.
 
-- **Tek seferde teslim.** UES'e son yüklediğiniz dosya değerlendirilir.
+- **Tek seferde teslim.** UES'e son yüklediğiniz dosya değerlendirilir;
+  en fazla üç kez yükleyebilirsiniz.
 - **Geç teslim:** her başlayan 24 saat için **10 puan** düşer. 48 saati aşan
   teslim kabul edilmez.
+
+> **UES'te bitiş tarihi 29 Aralık 2026, 23.59 görünür.** Bu, geç teslim
+> penceresinin kapanışıdır; **son teslim tarihi 27 Aralık'tır.** 27 Aralık
+> 23.59'dan sonraki her yükleme geç teslim sayılır ve yükleme saatine göre
+> puan düşülür.
 - Teslim edemeyecek bir durumunuz varsa **son tarihten önce** haber verin.
 
 ### Notunuzu ne zaman öğrenirsiniz?

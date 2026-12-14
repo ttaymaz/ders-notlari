@@ -13,7 +13,7 @@ Kısa adres: `tymz.org/bvap203`
 | Değerlendirme | Ağırlık | Tarih | Biçim |
 | ------------- | :-----: | ----- | ----- |
 | Ara Sınav | %40 | 09–13 Kasım 2026 | Tamamı test |
-| Dönem Projesi | %60 | Teslim **27 Aralık 2026**, Pazar 23.59 | Bireysel, tek dosya |
+| Dönem Projesi | %60 | Teslim **27 Aralık 2026**, Pazar 23.59 | Bireysel, HTML çıktısı ZIP içinde |
 
 Ara ödev yoktur. **Proje dönem içinde birikir:** her haftanın laboratuvarı
 projenin bir parçasını üretir, teslim tek seferde yapılır.
