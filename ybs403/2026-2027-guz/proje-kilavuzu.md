@@ -49,7 +49,7 @@ Dönem projesi son haftada tek seferde yazılan bir ödev değildir; dönem boyu
 
 ## 4. Proje Sunumu Kuralları (14. ve 15. Haftalar: 22 ve 29 Aralık 2026, 13.00–16.00)
 
-Toplam 10–11 takım iki haftaya dengeli biçimde paylaştırılır (Hafta başına 5 veya 6 takım). Her takıma **15–20 dakika** (12–15 dk sunum + 5 dk soru-cevap) süre ayrılmıştır. Her takımın sunum günü ve saat aralığı 18 Aralık 2026'da UES'te dersin sayfasında duyurulur. Sunum dosyası nihai raporla birlikte Teslim 3'te yüklenir.
+Bu dönem 12 takım vardır; takımlar iki haftaya eşit paylaştırılır (her gün 6 takım). Her takıma **15–20 dakika** (12–15 dk sunum + 5 dk soru-cevap) süre ayrılmıştır. Sunumlar her iki gün 13.15'te başlar; sunumlar arasında 5 dakika geçiş süresi, üç sunumdan sonra 15 dakika ara vardır. Takımların sunum günü ve saati UES'te dersin sayfasında duyurulmuştur. Sunum dosyası nihai raporla birlikte Teslim 3'te yüklenir.
 
 ### Zaman Yönetimi ve Sunum Akışı (Maksimum 20 Dk)
 
