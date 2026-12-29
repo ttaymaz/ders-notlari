@@ -10,9 +10,9 @@ Dönemin son dersine geldik. Bu hafta yeni bir konu işlemiyoruz.
 
 **Kapsam:** 1. haftadan 14. haftaya kadar **tüm** konular.
 **Ağırlık:** Genel ortalamanın **%60**'ı.
-**Format:** **5 klasik soru × 20 puan**, kısmi puan verilir.
+**Format:** **4 klasik soru × 25 puan**, kısmi puan verilir.
 
-Sınav tarihi ve saati ders sayfanızda duyurulmaktadır.
+Sınav tarihi, saati ve **süresi** ders sayfanızda duyurulmaktadır.
 
 ### Soru Yapısı
 
@@ -22,11 +22,10 @@ Sınav tarihi ve saati ders sayfanızda duyurulmaktadır.
 | **2** | **Kalıtım, ezme ve polimorfizm** — hiyerarşi kurma | 5–6, 9 |
 | **3** | Verilen kodda **hataları bulup düzeltme** | 1–14 |
 | **4** | **Tasarım kararı ve koleksiyonlar** — gerekçelendirme | 10–14 |
-| **5** | **Dosyadan koleksiyona** — satırı nesneye çevirmek | 13 |
 
-> **Vizeden farkı:** Vizede çoktan seçmeli bir bölüm vardı. Finalde yok — beş sorunun beşi de klasik. Buna karşılık **kısmi puan** her soruda geçerli: yarım kalan bir çözüm de puan alır.
+> **Vizeden farkı:** Vizede çoktan seçmeli bir bölüm vardı. Finalde yok — dört sorunun dördü de klasik. Buna karşılık **kısmi puan** her soruda geçerli: yarım kalan bir çözüm de puan alır.
 
-![Finalin beş sorusu](assets/02-final-yapisi.svg)
+![Finalin dört sorusu](assets/02-final-yapisi.svg)
 
 ### Ağırlık Merkezi
 
@@ -151,7 +150,7 @@ Her üye için tek soru: **bütün türlerde var mı, aynı mı çalışıyor, g
 | Alanı `public` yapıp kuralı metoda yazmak | Kural atlanabilir |
 | Polimorfizm yerine tür kontrolü zinciri | Yeni tür = her zinciri açmak |
 
-> **Sınav ipucu:** Üçüncü sorudaki sekiz hatanın yarısından fazlası bu iki tablodan gelecek. Her satırı okuyun ve "neden böyle oluyor?" sorusunu cevaplayabildiğinizden emin olun.
+> **Sınav ipucu:** Üçüncü soruya bu iki tabloyla hazırlanın. Her satırı okuyun ve "neden böyle oluyor?" sorusunu cevaplayabildiğinizden emin olun.
 
 ---
 
@@ -173,7 +172,7 @@ Yanıldığınız blok, dönmeniz gereken haftayı gösterir — eşleme `kod/RE
 
 Çözümü ve **puanlama ölçütlerini** `kod/03-prova-cozumu.cs` içinde bulacaksınız. Çözmeden bakmayın.
 
-> Bu prova sınavın **üç sorusunu tek problemde** birleştirir. Gerçek sınavda bunlar ayrı ayrı sorulur ve her biri 20 puandır.
+> Bu prova sınavın **üç sorusunu tek problemde** birleştirir. Gerçek sınavda bunlar ayrı ayrı sorulur ve her biri 25 puandır.
 
 ### 3. soru provası — hata avı
 
@@ -195,9 +194,11 @@ Yanıldığınız blok, dönmeniz gereken haftayı gösterir — eşleme `kod/RE
 Yedinci hatayı derleyici bulamaz: program derlenir, çalışır ve *Collection was modified* diyerek çöker. Sekizinci hatayı ise ne derleyici ne de çalışma zamanı bulur — program sessizce yanlış çalışır. Dönem boyunca konuştuğumuz **mantık ve tasarım hatası** budur.
 </details>
 
-### 5. soru provası — dosyadan koleksiyona
+### Dosyadan koleksiyona — ek çalışma
 
-Bu sorunun provası 13. haftanın kendi dosyalarıdır:
+Finalde dosya işlemleri **ayrı bir soru olarak sorulmuyor**; bahar dönemindeki
+projede ilk işiniz bu olacağı için yine de çalışın. Provası 13. haftanın kendi
+dosyalarıdır:
 
 | Dosya | Neyin provası |
 | ----- | ------------- |
@@ -205,7 +206,7 @@ Bu sorunun provası 13. haftanın kendi dosyalarıdır:
 | `13-koleksiyonlar-ve-jenerikler/kod/06-koleksiyonu-kaydetme.cs` | Nesneyi satıra çevirmek |
 | `13-koleksiyonlar-ve-jenerikler/kod/hatali/02-satiri-nesneye-cevirme.cs` | Üç ayrıştırma tuzağı |
 
-Hatalı dosyadaki **üçüncü** hatayı bulabiliyorsanız bu soruya hazırsınız: program
+Hatalı dosyadaki **üçüncü** hatayı bulabiliyorsanız projeye hazırsınız: program
 çökmeden, hata vermeden bir satırı kaybediyor. Bulmanın tek yolu **saymaktır.**
 
 ---

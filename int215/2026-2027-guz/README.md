@@ -20,7 +20,13 @@ tasarım bahar döneminde, bu temelin üzerine gelir.
 | Sınav | Ağırlık | Tarih | Kapsam |
 | ----- | :-----: | ----- | ------ |
 | Ara Sınav | %40 | 09–13 Kasım 2026 | 1.–7. hafta |
-| Final | %60 | 04–15 Ocak 2027 | Tüm dönem |
+| Final | %60 | **5 Ocak 2027 Salı, 14.15** | Tüm dönem |
+
+**Final biçimi:** 4 klasik soru × 25 puan, kısmi puan verilir · **45 dakika** · ikinci yarının konuları daha ağırlıklı. Soru yapısı: [15. hafta notu](../../konular/nesne-tabanli-programlama/15-donem-ozeti/not.md), "Final Sınavı" bölümü.
+
+> **Değişiklik:** Ders notunda final daha önce 5 soru × 20 puan olarak
+> duyurulmuştu. Geçerli biçim yukarıdaki **4 soru × 25 puandır**; dosya işlemleri
+> finalde ayrı bir soru olarak sorulmaz.
 
 Sınavların soru yapısı 7. haftada, ara sınav provasıyla birlikte duyurulur.
 

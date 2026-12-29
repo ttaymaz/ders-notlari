@@ -13,7 +13,9 @@ Kısa adres: `tymz.org/bil113`
 | Sınav | Ağırlık | Tarih | Kapsam |
 | ----- | :-----: | ----- | ------ |
 | Ara Sınav | %40 | 09–13 Kasım 2026 | 1.–7. hafta |
-| Final | %60 | 04–15 Ocak 2027 | Tüm dönem |
+| Final | %60 | **13 Ocak 2027 Çarşamba, 10.30** | Tüm dönem |
+
+**Final biçimi:** 4 klasik soru × 25 puan, kısmi puan verilir · **45 dakika** · ikinci yarının konuları daha ağırlıklı. Soru yapısı: [15. hafta notu](../../konular/programlamaya-giris/15-donem-ozeti/not.md), "Final Sınavı" bölümü.
 
 ## Haftalık Plan
 

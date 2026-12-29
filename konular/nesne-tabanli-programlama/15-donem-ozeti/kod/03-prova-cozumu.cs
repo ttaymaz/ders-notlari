@@ -185,7 +185,7 @@ class Sube
 // =====================================================================
 //
 //   Gerçek sınavda bu parçalar 1., 2. ve 4. soruya dağılır ve o
-//   soruların her biri 20 puandır. Buradaki 25, provanın kendi ölçeği.
+//   soruların her biri 25 puandır. Prova da aynı ölçekte.
 //
 //   1. Soyut sınıf doğru kurulmuş                                5
 //      abstract sınıf + üç özellik private set + protected kurucu

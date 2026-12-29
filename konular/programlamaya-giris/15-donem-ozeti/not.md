@@ -296,7 +296,7 @@ Dördüncü, beşinci, altıncı ve yedinci hataları **derleyici bulamaz**. Pro
 
 ## 8. Çalışma Tavsiyeleri
 
-**Kod okuyun, yazmakla yetinmeyin.** Sınav sorularının önemli kısmı "bu kodun çıktısı nedir?" tipinde. Örnek kodları açın, çalıştırmadan önce çıktıyı tahmin edin.
+**Kod okuyun, yazmakla yetinmeyin.** Üçüncü soruda hatayı bulmak için önce kodun ne yaptığını görmeniz gerekir. Örnek kodları açın, çalıştırmadan önce çıktıyı tahmin edin; tahmininiz tutmuyorsa nedenini bulun.
 
 **Elle izleme yapın.** Bir döngünün ne yaptığını anlamak için değişkenlerin turdaki değerlerini kağıda yazın. Profesyoneller de bu yöntemi kullanır.
 

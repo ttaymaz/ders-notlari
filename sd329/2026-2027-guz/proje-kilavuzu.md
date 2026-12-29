@@ -215,7 +215,10 @@ olan reponun git geçmişi puanının yarısını alır.
 kopyalanır; sonraki commit'ler değerlendirilmez. Repo bu saate kadar
 **public** yapılır (**Settings → General → Danger Zone → Change visibility**).
 
-**Teslim için ayrıca bir şey yüklemezsiniz.** Repo adresiniz formdan bilinir.
+**UES'teki "SD329 Dönem Projesi (Final) — Repo Adresi" ödevine** yalnızca repo
+adresinizi içeren bir `.txt` dosyası yükleyiniz (tek satır, ör.
+`https://github.com/kullanici-adi/repo-adi`). Ödev 2 Ocak 2027, 23.59'da kapanır.
+Değerlendirme yine repodan yapılır; dosyayı yüklemek son teslim saatini uzatmaz.
 
 ---
 

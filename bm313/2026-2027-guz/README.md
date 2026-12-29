@@ -11,9 +11,11 @@ Kısa adres: `tymz.org/bm313`
 | Değerlendirme | Ağırlık | Tarih | Kapsam |
 | ------------- | :-----: | ----- | ------ |
 | **Ara Sınav** | %40 | **13 Kasım 2026 Cuma, 11.00** | 1.–7. hafta · Sanallaştırma |
-| **Yarıyıl Sonu Sınavı** | %60 | 04–15 Ocak 2027 | Dönemin tamamı · ağırlık 9.–15. haftalarda |
+| **Yarıyıl Sonu Sınavı** | %60 | **15 Ocak 2027 Cuma, 11.00** | Dönemin tamamı · ağırlık 9.–15. haftalarda |
 
 **Ara sınav biçimi:** 25 çoktan seçmeli soru, 5 seçenek, yalnızca biri doğru · **40 dakika** · hesap makinesi kullanılmaz. Bazı sorular ortak bir duruma bağlıdır. Biçimin ayrıntısı ve cevaplı örnek sorular: **[Ara Sınava Hazırlık](../../konular/isletim-sistemleri/08-ara-sinav-hazirlik/not.md)**
+
+**Yarıyıl sonu sınavı biçimi:** 20 çoktan seçmeli soru × 5 puan, 5 seçenek, yalnızca biri doğru · **40 dakika** · hesap makinesi kullanılmaz. Ara sınavdakine göre soru başına daha fazla süre vardır. Bazı sorular ortak bir duruma bağlıdır. Çalışma önerileri: **[Dönemin haritası](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/not.md)**, "Final sınavına nasıl çalışmalı?" bölümü.
 
 ## Çalışma Ortamı
 
