@@ -124,8 +124,8 @@ Zayıf cümle:
 
 Güçlü cümle:
 
-> Ölçüm başına ortalama araç sayısı hafta içi 38, hafta sonu 24. Fark en çok
-> sabah 08'de açılıyor; akşam 20'den sonra kapanıyor.
+> Ölçüm başına ortalama araç sayısı hafta içi 100,8, hafta sonu 70,8.
+> Fark en çok sabah 06'da açılıyor (148,8'e karşı 63,6); gece yarısı kapanıyor.
 
 İkisi aynı veriden çıkıyor. Fark şu: ikincisi **yanlışlanabilir.** Birinci
 cümleye kimse "emin misin?" diye soramaz, çünkü bir şey iddia etmiyor.

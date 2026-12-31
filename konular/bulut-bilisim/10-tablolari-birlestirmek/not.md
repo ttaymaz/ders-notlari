@@ -133,7 +133,7 @@ Altı günü bulduk. Şimdi günlük serinin o bölgesine bakın:
 
 21 Aralık eksik listesinde **yok** — çünkü o güne ait satırlar var. Ama normal
 bir cumartesinin **yüzde üçü** kadar araç sayılmış. 19 Aralık (Perşembe) de
-benzer: 2.657.108, Ocak'ın en düşük hafta içi gününün yarısından az.
+benzer: 2.657.108, bir önceki perşembenin (7.124.589) **yüzde 37'si.**
 
 > **Birleştirme eksik günü bulur, eksik ölçümü bulmaz.** `IS NULL` yalnızca
 > hiç satırı olmayan günü yakalar. Satırı olan ama kapsaması çökmüş bir gün

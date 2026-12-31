@@ -56,7 +56,7 @@ veriden çıkıyor.
 
 | Zayıf | Güçlü |
 | ----- | ----- |
-| Trafik hafta içi daha yoğun | Ölçüm başına ortalama araç hafta içi 38, hafta sonu 24; fark en çok sabah 08'de |
+| Trafik hafta içi daha yoğun | Ölçüm başına ortalama araç hafta içi 100,8, hafta sonu 70,8; fark en çok sabah 06'da |
 | Veride eksik günler var | Beklenen 62 günün 56'sı ölçülmüş; eksik altı gün 17–30 Aralık arasında kümelenmiş |
 | Tablo CSV'den hızlı | Tablo sorgusu 0,74 sn, CSV 1,00 sn; ama aynı CSV sorgusu başka oturumda 1,54 sn ölçüldü, yani fark gürültüyle aynı mertebede |
 | Verimiz kişisel veri değil | Satır birimi bölge ve saat; hücrede tek aracın değil araçların sayısı var, hiçbir sütun bir kişiye geri götürmüyor |
