@@ -59,13 +59,13 @@ Misafir çekirdeğin kendisini çekirdek modunda çalıştırmak olmaz: o zaman 
 - Misafir çekirdek **ayrıcalıklı** bir komut çalıştırmaya çalıştığında (kesmeleri kapatmak, sayfa tablosunu değiştirmek, bir aygıta yazmak) işlemci **tuzağa** düşer ve denetim hipervizöre geçer.
 - Hipervizör, o komutun **o misafir için** yapması gerekeni taklit eder ve misafire geri döner. Misafir bir şey fark etmez.
 
-Misafirdeki bir program sistem çağrısı yaptığında da tuzak önce hipervizöre düşer; hipervizör onu misafirin tuzak tablosuna yönlendirir. Her tuzak bir bağlam değişimidir; sanal makineler bu yüzden G/Ç ve sistem çağrısı yoğun işlerde yavaşlar.
+Misafirdeki bir program sistem çağrısı yaptığında da tuzak önce hipervizöre düşer; hipervizör onu misafirin tuzak tablosuna yönlendirir. Her tuzakta misafirin durumu saklanır, hipervizör çalışır, sonra misafire dönülür; bu gidiş geliş sıradan bir komuttan kat kat pahalıdır. Sanal makineler bu yüzden G/Ç ve sistem çağrısı yoğun işlerde yavaşlar.
 
 **x86'nın sorunu ve çözümleri.** Tuzakla-ve-taklit-et yalnızca bütün hassas komutlar ayrıcalıksız modda **tuzağa düşerse** çalışır. Eski x86 işlemcilerde bazı komutlar tuzağa düşmeden, sessizce farklı davranıyordu. Üç yol bulundu:
 
 - **İkili çeviri:** Hipervizör misafirin çekirdek kodunu çalıştırmadan önce tarar, sorunlu komutları güvenli karşılıklarıyla değiştirir.
 - **Paravirtualization:** Misafir işletim sistemi bir sanal makinede çalıştığını **bilerek** değiştirilir; ayrıcalıklı komut yerine hipervizörü doğrudan çağırır.
-- **Donanım desteği:** Bugünkü işlemcilerde (Intel VT-x, AMD-V) misafir için ayrı bir çalışma kipi vardır; hassas komutlar donanım tarafından yakalanır. Bugün yaygın olan budur.
+- **Donanım desteği:** Bugünkü işlemcilerde (Intel VT-x, AMD-V) misafir için ayrı bir çalışma kipi vardır; hassas komutlar donanım tarafından yakalanır. Misafir çekirdek bu kipin içinde kendi çekirdek modunda çalışır, ama son söz yine hipervizördedir; misafirdeki sıradan bir sistem çağrısı artık hipervizöre uğramadan doğrudan misafir çekirdeğe gider. Bugün yaygın olan budur.
 
 ### Belleği sanallaştırmak
 
@@ -76,7 +76,7 @@ Misafirdeki bir program sistem çağrısı yaptığında da tuzak önce hiperviz
 Misafir çekirdek kendi sayfa tablosunu kurar ve "fiziksel" sandığı adreslere çevirir; ama o adresler de sanaldır. Hipervizör her misafirin "fiziksel" belleğini gerçek makinenin belleğinde bir yere yerleştirir ve ikinci bir tabloyla çevirir.
 
 - Eski yol, **gölge sayfa tabloları:** Hipervizör iki tabloyu birleştiren üçüncü bir tablo tutar ve donanıma onu verir. Misafir kendi tablosunu her değiştirdiğinde tuzak düşer, gölge tablo güncellenir — pahalı.
-- Bugünkü yol, **iç içe sayfalama:** Donanım iki tabloyu da kendisi yürür. TLB ıskası artık daha pahalıdır (her düzeyde iki tablo okunur), bu yüzden 6. haftanın TLB'si burada daha da önemlidir.
+- Bugünkü yol, **iç içe sayfalama:** Donanım iki tabloyu da kendisi yürür. TLB ıskası artık daha pahalıdır (misafir tablosunun her düzeyi için hipervizörün tablosu da yürünür), bu yüzden 6. haftanın TLB'si burada daha da önemlidir.
 
 ---
 
@@ -169,13 +169,14 @@ Konular farklı, ama aynı birkaç fikir her bölümde yeniden karşımıza çı
 - **Elle izleme** soruları dönemin her bölümünde var: zamanlama çizelgesi, adres çevirme, sayfa değiştirme, Banker, disk zamanlama, `vsfs.py` durumları, izin tabloları. Her birini bir kez `-c` olmadan çözüp kontrol edin.
 - Her haftanın **Sık Yapılan Hatalar** ve **Kendinizi Sınayın** bölümlerine dönün.
 - Tekrar eden fikirler listesindeki bağlantıları kurun: bir kavramı başka bir haftadakiyle karşılaştırmak, iki haftayı birden öğrenmenin en kısa yoludur.
+- Sınavın biçimi ve on cevaplı örnek soru: [Finale Hazırlık](../16-final-hazirlik/not.md).
 
 ---
 
 ## 5. Sık Yapılan Hatalar
 
 - **"Konteyner küçük bir sanal makinedir."** Konteynerin kendi çekirdeği yoktur; ana makinenin çekirdeğini paylaşır.
-- **"Misafir çekirdek, çekirdek modunda çalışır."** Ayrıcalıksız çalışır; ayrıcalıklı komutları tuzakla hipervizöre gider.
+- **"Misafir çekirdek, çekirdek modunda çalışır."** Tuzakla-ve-taklit-et'te ayrıcalıksız çalışır; ayrıcalıklı komutları tuzakla hipervizöre gider. Donanım desteğinde misafire ait ayrı bir kipte çalışır; iki durumda da donanımın sahibi hipervizördür.
 - **Tür 1 ile tür 2'yi karıştırmak.** Tür 1 doğrudan donanımda, tür 2 bir işletim sisteminin üzerinde.
 - **"Konteynerdeki root, makinenin root'udur."** User ad alanında içerideki root dışarıdaki sıradan bir kullanıcıya eşlenir.
 - **"Sanal makinede bellek erişimi bir çeviridir."** İki çeviridir: misafir sanal → misafir fiziksel → makine.

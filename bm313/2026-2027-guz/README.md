@@ -15,7 +15,7 @@ Kısa adres: `tymz.org/bm313`
 
 **Ara sınav biçimi:** 25 çoktan seçmeli soru, 5 seçenek, yalnızca biri doğru · **40 dakika** · hesap makinesi kullanılmaz. Bazı sorular ortak bir duruma bağlıdır. Biçimin ayrıntısı ve cevaplı örnek sorular: **[Ara Sınava Hazırlık](../../konular/isletim-sistemleri/08-ara-sinav-hazirlik/not.md)**
 
-**Yarıyıl sonu sınavı biçimi:** 20 çoktan seçmeli soru × 5 puan, 5 seçenek, yalnızca biri doğru · **40 dakika** · hesap makinesi kullanılmaz. Ara sınavdakine göre soru başına daha fazla süre vardır. Bazı sorular ortak bir duruma bağlıdır. Çalışma önerileri: **[Dönemin haritası](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/not.md)**, "Final sınavına nasıl çalışmalı?" bölümü.
+**Yarıyıl sonu sınavı biçimi:** 20 çoktan seçmeli soru × 5 puan, 5 seçenek, yalnızca biri doğru · **40 dakika** · hesap makinesi kullanılmaz. Ara sınavdakine göre soru başına daha fazla süre vardır. Bazı sorular ortak bir duruma bağlıdır. Çalışma önerileri ve cevaplı örnek sorular: **[Finale Hazırlık](../../konular/isletim-sistemleri/16-final-hazirlik/not.md)**
 
 ## Çalışma Ortamı
 
@@ -43,7 +43,7 @@ Ders içeriği [`konular/isletim-sistemleri/`](../../konular/isletim-sistemleri/
 | 12 | G/Ç aygıtları, disk ve disk zamanlama | 36–38 | [not](../../konular/isletim-sistemleri/12-gc-aygitlari-ve-disk/not.md) |
 | 13 | Dosya sistemleri ve günlükleme | 39, 40, 42 | [not](../../konular/isletim-sistemleri/13-dosya-sistemleri/not.md) · [kod](../../konular/isletim-sistemleri/13-dosya-sistemleri/kod/) |
 | 14 | Koruma ve güvenlik | 53–55 | [not](../../konular/isletim-sistemleri/14-koruma-ve-guvenlik/not.md) · [kod](../../konular/isletim-sistemleri/14-koruma-ve-guvenlik/kod/) |
-| 15 | Sanal makineler ve konteynerler · dönem kapanışı | Ek: VM | [not](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/not.md) · [kod](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/kod/) |
+| 15 | Sanal makineler ve konteynerler · dönem kapanışı · finale hazırlık | Ek: VM | [not](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/not.md) · [kod](../../konular/isletim-sistemleri/15-sanal-makineler-ve-konteynerler/kod/) · [hazırlık](../../konular/isletim-sistemleri/16-final-hazirlik/not.md) |
 
 ## Sunumlar
 
